@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marco Fabbri, Software Engineer e IT Project Manager</title>
+<meta name="description" content="Portfolio di Marco Fabbri: sviluppo software, gestione progetti e infrastruttura IT.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--ink:#10263d;--muted:#4d6175;--line:#c5d2dd;--panel:#fff;--accent:#0b63c5;--signal:#ffc83d}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1b2a;--ink:#e8eff5;--muted:#a3b5c6;--line:#2b435a;--panel:#142638;--accent:#6fb4ff}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:2rem;margin-bottom:1.5rem}h3{font-size:1.3rem}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem;padding-top:1.25rem}
+header p{font-size:1.3rem;max-width:38rem}
+.flow{display:flex;flex-wrap:wrap;align-items:center;margin:2.5rem 0 0;padding:0;list-style:none}
+.flow li{border:2px solid var(--ink);background:var(--panel);padding:.5rem 1rem;font-weight:600;margin:.4rem 0}
+.flow li+li{margin-left:2rem;position:relative}
+.flow li+li::before{content:"";position:absolute;right:calc(100% + 2px);top:50%;width:2rem;height:4px;margin-top:-2px;background:var(--signal)}
+section{padding-top:5rem}
+.job{border-top:1px solid var(--line);padding:1.5rem 0}
+.when{color:var(--muted)}.job p{margin:.5rem 0 0;max-width:42rem}
+.skills{display:grid;grid-template-columns:12rem 1fr;gap:.9rem 1.5rem;margin:0}
+dt{font-weight:600}dd{margin:0}
+footer{margin-top:5rem;border-top:4px solid var(--signal);padding:2rem 0 3rem}
+@media(max-width:40rem){.skills{grid-template-columns:1fr;gap:.3rem}dd{margin-bottom:1rem}.flow{display:block}.flow li{width:max-content;max-width:100%}.flow li+li{margin:1.5rem 0 0}.flow li+li::before{left:1.5rem;right:auto;top:auto;bottom:calc(100% + 2px);width:4px;height:1.5rem}}
+
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:.9rem 0;align-items:center}
+nav b{margin-right:auto;font:800 1.2rem "Bricolage Grotesque",sans-serif}nav a{text-decoration:none;color:var(--ink)}
+section{scroll-margin-top:4rem}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:center;min-height:75vh;padding:3rem 0}
+.mono{aspect-ratio:1;display:grid;place-items:center;background:#0b4f96;color:#fff;font:800 clamp(4rem,12vw,8rem) "Bricolage Grotesque",sans-serif;border-radius:50% 50% 0 50%;box-shadow:1rem 1rem 0 var(--signal)}
+.btn{display:inline-block;padding:.7rem 1.4rem;margin:0 .6rem .6rem 0;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}
+.btn.main{background:var(--ink);color:var(--bg)}.btn:hover{background:var(--signal);border-color:var(--signal);color:#10263d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.25rem}
+.card{background:var(--panel);border-top:6px solid var(--accent);padding:1.5rem}.card p{margin:.6rem 0}.card small{color:var(--muted);font-size:.95rem}
+@media(max-width:40rem){.hero{grid-template-columns:1fr;min-height:0}.mono{width:11rem;order:-1}nav{gap:.9rem}nav b{width:100%}section{scroll-margin-top:7rem}}
+@media(prefers-reduced-motion:no-preference){
+.hero>div{animation:entra .8s ease-out both}.hero>.mono{animation:entra .8s .2s ease-out both,galleggia 6s 1s ease-in-out infinite}
+.flow li{animation:accendi .5s both}.flow li:nth-child(2){animation-delay:.2s}.flow li:nth-child(3){animation-delay:.4s}.flow li:nth-child(4){animation-delay:.6s}.flow li:nth-child(5){animation-delay:.8s}
+.card,.btn{transition:transform .25s,box-shadow .25s,background .25s}.card:hover{transform:translateY(-6px);box-shadow:0 .8rem 0 -.2rem var(--signal)}.btn:hover{transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.reveal.visibile{opacity:1;transform:none}
+.card.reveal.visibile:hover{transform:translateY(-6px)}
+}
+@keyframes entra{from{opacity:0;transform:translateY(20px)}}
+@keyframes accendi{from{opacity:0;transform:scale(.85)}}
+@keyframes galleggia{50%{transform:translateY(-12px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sezioni"><b>Marco Fabbri</b><a href="#cosa-faccio">Cosa faccio</a><a href="#esperienza">Esperienza</a><a href="#competenze">Tecnologie</a><a href="#formazione">Formazione</a><a href="#contatti">Contatti</a></nav>
+<header class="hero">
+<div>
+<h1>Marco Fabbri</h1>
+<p>Software Engineer e IT Project Manager a Forlì. Realizzo soluzioni digitali che semplificano il lavoro e mettono in collegamento persone e sistemi.</p>
+<a class="btn main" href="#cosa-faccio">Scopri cosa faccio</a><a class="btn" href="#contatti">Contattami</a>
+</div>
+<div class="mono" aria-hidden="true">MF</div>
+</header>
+<main>
+<section id="cosa-faccio">
+<h2>Le mie competenze</h2>
+<div class="grid">
+<article class="card"><h3>Sviluppo software</h3><p>Applicativi gestionali full-stack, microservizi e integrazioni tra sistemi, dall’analisi al rilascio.</p><small>Python, C#, SQL, FastAPI, Vue.js, .NET</small></article>
+<article class="card"><h3>Gestione progetti</h3><p>Raccolta dei requisiti, pianificazione, avanzamento e formazione, coordinando IT, business e fornitori.</p><small>Jira, SAP, Power Apps, Power BI</small></article>
+<article class="card"><h3>Gestione infrastruttura IT</h3><p>Configurazione e gestione di servizi e applicativi, deploy e ottimizzazione delle prestazioni.</p><small>Linux, Windows Server, Docker, Kubernetes, VMware</small></article>
+</div>
+</section>
+<section id="esperienza">
+<h2>Esperienza</h2>
+<article class="job"><h3>IT Project Manager, Ferretti Group</h3><div class="when">Giugno 2025 – oggi</div><p>Gestisco progetti IT applicativi e infrastrutturali, dai requisiti alla produzione. Coordino IT, ufficio tecnico, produzione, controllo di gestione e fornitori, e seguo le integrazioni di SAP con Power Apps e Power BI.</p></article>
+<article class="job"><h3>Software Engineer e Application Manager, Poltronesofà</h3><div class="when">Aprile 2021 – giugno 2025</div><p>Ho sviluppato microservizi e gestionali full-stack per CRM, marketing digitale, produzione e logistica. Ho organizzato il team di sviluppo, gestito l’infrastruttura e migliorato le prestazioni con query ottimizzate e caching.</p></article>
+<article class="job"><h3>Full Stack Developer, Vanguard System</h3><div class="when">Gennaio – marzo 2021</div><p>Applicativi web per la gestione di flotte e progetti, con integrazione di software e componenti hardware.</p></article>
+<article class="job"><h3>IT Analyst e Full Stack Developer, Onit Group</h3><div class="when">Novembre 2017 – dicembre 2020</div><p>Applicativi per la sanità: ingegneria clinica, centri vaccinali e cartella clinica elettronica. Ho partecipato a progetti regionali come SIAVr e OnBioMed.</p></article>
+<article class="job"><h3>IT Consultant e Product Specialist, Engineering</h3><div class="when">Maggio – novembre 2017</div><p>Configurazione di software ospedaliero, collaudi e formazione del personale sanitario.</p></article>
+</section>
+<section id="competenze">
+<h2>Strumenti e tecnologie</h2>
+<dl class="skills">
+<dt>Gestione progetti</dt><dd>Raccolta requisiti, pianificazione, Jira, test e formazione dei key user</dd>
+<dt>Linguaggi</dt><dd>Python, C#, SQL, PL-SQL, JavaScript</dd>
+<dt>Framework</dt><dd>FastAPI, Flask, Vue 3, Nuxt, jQuery, .NET Framework, .NET Core, MVC, Web Forms</dd>
+<dt>Database</dt><dd>Oracle, PostgreSQL, SQL Server</dd>
+<dt>DevOps e sistemi</dt><dd>Docker, Kubernetes, GitLab, ArgoCD, Linux, Windows Server, VMware vSphere, Heroku, WSL</dd>
+<dt>Gestionali e CRM</dt><dd>SAP ECC 6, Microsoft Business Central, Salesforce</dd>
+<dt>Altri strumenti</dt><dd>Apache Airflow, Keycloak, Strapi, osTicket, Microsoft 365</dd>
+</dl>
+</section>
+<section id="formazione">
+<h2>Formazione e lingue</h2>
+<dl class="skills">
+<dt>2014 – 2017</dt><dd>Laurea magistrale in Ingegneria Biomedica, Università di Bologna, 110/110</dd>
+<dt>2010 – 2014</dt><dd>Laurea triennale in Ingegneria Biomedica, Università di Bologna</dd>
+<dt>2010</dt><dd>Liceo scientifico A. Einstein di Rimini, bilinguismo inglese e tedesco</dd>
+<dt>Lingue</dt><dd>Inglese ottimo (B2), tedesco sufficiente</dd>
+</dl>
+</section>
+</main>
+<footer id="contatti">
+<h2>Parliamone</h2>
+<a href="mailto:marco.fabbri30@gmail.com">marco.fabbri30@gmail.com</a>
+</footer>
+</div>
+<script>
+if ('IntersectionObserver' in window) {
+  const osserva = new IntersectionObserver(voci => voci.forEach(v => {
+    if (v.isIntersecting) { v.target.classList.add('visibile'); osserva.unobserve(v.target); }
+  }), { threshold: 0.1 });
+  document.querySelectorAll('main h2, .card, .job, .skills').forEach(el => { el.classList.add('reveal'); osserva.observe(el); });
+}
+</script>
+</body>
+</html>
