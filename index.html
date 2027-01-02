@@ -50,6 +50,13 @@ section{scroll-margin-top:4rem}
 @keyframes entra{from{opacity:0;transform:translateY(20px)}}
 @keyframes accendi{from{opacity:0;transform:scale(.85)}}
 @keyframes galleggia{50%{transform:translateY(-12px)}}
+details{margin-top:.9rem;max-width:42rem}summary{width:max-content;cursor:pointer;list-style:none;border:2px solid var(--ink);padding:.35rem 1rem;font-weight:600}
+summary::-webkit-details-marker{display:none}summary:hover{background:var(--signal);border-color:var(--signal);color:#10263d}
+details[open] summary{background:var(--ink);border-color:var(--ink);color:var(--bg)}li{overflow-wrap:anywhere}
+summary{display:flex;align-items:center;gap:.6rem;border:0;padding:.3rem 0;color:var(--accent)}
+summary:hover,details[open] summary{background:none;color:var(--accent)}summary:hover{text-decoration:underline}
+summary::after{content:"";width:.45rem;height:.45rem;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .3s}
+details.aperto summary::after{transform:rotate(225deg)}details ul{margin:0;padding-top:.6rem}.box{overflow:hidden}
 </style>
 </head>
 <body>
@@ -74,11 +81,11 @@ section{scroll-margin-top:4rem}
 </section>
 <section id="esperienza">
 <h2>Esperienza</h2>
-<article class="job"><h3>IT Project Manager, Ferretti Group</h3><div class="when">Giugno 2025 – oggi</div><p>Gestisco progetti IT applicativi e infrastrutturali, dai requisiti alla produzione. Coordino IT, ufficio tecnico, produzione, controllo di gestione e fornitori, e seguo le integrazioni di SAP con Power Apps e Power BI.</p></article>
-<article class="job"><h3>Software Engineer e Application Manager, Poltronesofà</h3><div class="when">Aprile 2021 – giugno 2025</div><p>Ho sviluppato microservizi e gestionali full-stack per CRM, marketing digitale, produzione e logistica. Ho organizzato il team di sviluppo, gestito l’infrastruttura e migliorato le prestazioni con query ottimizzate e caching.</p></article>
-<article class="job"><h3>Full Stack Developer, Vanguard System</h3><div class="when">Gennaio – marzo 2021</div><p>Applicativi web per la gestione di flotte e progetti, con integrazione di software e componenti hardware.</p></article>
-<article class="job"><h3>IT Analyst e Full Stack Developer, Onit Group</h3><div class="when">Novembre 2017 – dicembre 2020</div><p>Applicativi per la sanità: ingegneria clinica, centri vaccinali e cartella clinica elettronica. Ho partecipato a progetti regionali come SIAVr e OnBioMed.</p></article>
-<article class="job"><h3>IT Consultant e Product Specialist, Engineering</h3><div class="when">Maggio – novembre 2017</div><p>Configurazione di software ospedaliero, collaudi e formazione del personale sanitario.</p></article>
+<article class="job"><h3>IT Project Manager, Ferretti Group</h3><div class="when">Giugno 2025 – oggi</div><p>Gestisco progetti IT applicativi e infrastrutturali, dai requisiti alla produzione. Coordino IT, ufficio tecnico, produzione, controllo di gestione e fornitori, e seguo le integrazioni di SAP con Power Apps e Power BI.</p><details><summary>Maggiori dettagli</summary><ul><li>Gestione di progetti applicativi e infrastrutturali, dalla raccolta requisiti al rilascio</li><li>Requisiti funzionali per l’evoluzione del project management industriale su SAP</li><li>Pianificazione di analisi, design, sviluppo, test e go-live, con tempi, milestone e dipendenze</li><li>Monitoraggio dell’avanzamento con Jira e gestione delle criticità</li><li>Supporto ai key user durante test, formazione e avviamento</li><li>Integrazioni tra SAP, Power Apps e Power BI</li></ul></details></article>
+<article class="job"><h3>Software Engineer e Application Manager, Poltronesofà</h3><div class="when">Aprile 2021 – giugno 2025</div><p>Ho sviluppato microservizi e gestionali full-stack per CRM, marketing digitale, produzione e logistica. Ho organizzato il team di sviluppo, gestito l’infrastruttura e migliorato le prestazioni con query ottimizzate e caching.</p><details><summary>Maggiori dettagli</summary><ul><li>Microservizi di integrazione, servizi web e gestionali full-stack su misura</li><li>Estrazioni dati e gestione dei rilasci in produzione</li><li>Organizzazione del team di sviluppo: strumenti, tecnologie e processi</li><li>Supporto ai responsabili di area in CRM, digital marketing, manufacturing e logistica</li><li>Gestione dell’infrastruttura e deploy degli applicativi</li><li>Ottimizzazione di codice e query, caching e riduzione del carico sui server</li><li>Tecnologie: FastAPI, Python, .NET Framework, Vue.js, PWA, Oracle, SQL Server, PL-SQL, Docker, GitLab, Flask, Apache Airflow, Linux, Heroku, PostgreSQL, Salesforce</li></ul></details></article>
+<article class="job"><h3>Full Stack Developer, Vanguard System</h3><div class="when">Gennaio – marzo 2021</div><p>Applicativi web per la gestione di flotte e progetti, con integrazione di software e componenti hardware.</p><details><summary>Maggiori dettagli</summary><ul><li>Applicativi web gestionali per flotte e project management</li><li>Integrazioni dati con software e componenti hardware</li><li>Tecnologie: .NET, Angular, SQL Server</li><li>Società del gruppo Global Sistemi, a Forlì</li></ul></details></article>
+<article class="job"><h3>IT Analyst e Full Stack Developer, Onit Group</h3><div class="when">Novembre 2017 – dicembre 2020</div><p>Applicativi per la sanità: ingegneria clinica, centri vaccinali e cartella clinica elettronica. Ho partecipato a progetti regionali come SIAVr e OnBioMed.</p><details><summary>Maggiori dettagli</summary><ul><li>Analisi, progettazione e sviluppo di applicativi web per la sanità pubblica e privata</li><li>Sistemi per ingegneria clinica, centri vaccinali e cartella clinica elettronica</li><li>SIAVr, anagrafe vaccinale per Piemonte, Veneto, Aosta e Bolzano</li><li>OnBioMed per AVEC, IRST e Romagna</li><li>Tecnologie: .NET, Oracle</li></ul></details></article>
+<article class="job"><h3>IT Consultant e Product Specialist, Engineering</h3><div class="when">Maggio – novembre 2017</div><p>Configurazione di software ospedaliero, collaudi e formazione del personale sanitario.</p><details><summary>Maggiori dettagli</summary><ul><li>Sviluppo e configurazione di software ospedaliero</li><li>Gestione dei test di collaudo</li><li>Formazione del personale sanitario</li><li>Clienti come l’Ospedale Maggiore di Bologna e l’AUSL di Parma</li></ul></details></article>
 </section>
 <section id="competenze">
 <h2>Strumenti e tecnologie</h2>
@@ -111,9 +118,33 @@ section{scroll-margin-top:4rem}
 if ('IntersectionObserver' in window) {
   const osserva = new IntersectionObserver(voci => voci.forEach(v => {
     if (v.isIntersecting) { v.target.classList.add('visibile'); osserva.unobserve(v.target); }
-  }), { threshold: 0.1 });
+  }), { threshold: 0 });
   document.querySelectorAll('main h2, .card, .job, .skills').forEach(el => { el.classList.add('reveal'); osserva.observe(el); });
 }
+</script>
+<script>
+document.querySelectorAll('details').forEach(d => {
+  const riga = d.querySelector('summary'), box = document.createElement('div');
+  box.className = 'box';
+  box.append(d.querySelector('ul'));
+  d.append(box);
+  let anim;
+  riga.addEventListener('click', e => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !box.animate) {
+      d.classList.toggle('aperto', !d.open);
+      return;
+    }
+    e.preventDefault();
+    const apri = !d.classList.contains('aperto');
+    const da = d.open ? box.offsetHeight : 0;
+    if (anim) anim.cancel();
+    d.open = true;
+    d.classList.toggle('aperto', apri);
+    const a = apri ? box.scrollHeight : 0;
+    anim = box.animate([{height: da + 'px', opacity: da ? 1 : 0}, {height: a + 'px', opacity: apri ? 1 : 0}], {duration: 350, easing: 'ease'});
+    anim.onfinish = () => { d.open = apri; };
+  });
+});
 </script>
 </body>
 </html>
